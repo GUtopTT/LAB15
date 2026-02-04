@@ -19,3 +19,15 @@ int main(){
 }
 
 //Do not modify source code above this line
+
+void shuffle(int &a, int &b, int &c, int &d){
+    int *p[4] = {&a, &b, &c, &d};
+
+    for(int i = 3; i > 0; i--){
+        int j = rand() % (i + 1);
+        int temp = *p[i];
+        *p[i] = *p[j];
+        *p[j] = temp;
+    }
+}
+
